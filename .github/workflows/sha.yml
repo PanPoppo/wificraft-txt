@@ -1,0 +1,23 @@
+name: SHA paczek
+on:
+  push:
+    branches: [main]
+    paths: ['**.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sha:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Policz SHA1 wszystkich zipów
+        run: |
+          git ls-files -z -- '*.zip' | xargs -0 -r sha1sum > sha.txt
+          cat sha.txt
+      - name: Zapisz sha.txt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add sha.txt
+          git diff --cached --quiet || (git commit -m "Aktualizacja sha.txt" && git push)
