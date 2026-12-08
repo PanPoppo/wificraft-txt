@@ -1,3 +1,3 @@
-832c2fc7630b508fbeccd7f971dff7956dc16b91  boxpvp/boxpvp.zip
-8eb19cc903d66297e26b4cdc78a75834c7b7a4bb  boxpvp_notxt/boxpvp_notxt.zip
-3c5231d269a3b213b439ef61d0ef1156c5edaa58  wificraft_bigmiecz/wificraft_bigmiecz.zip
+94e31e8bd4f85815d0b2103d73a3df55e938f627  boxpvp/boxpvp.zip
+c836aa4a5ba2271cf1f01e08173fc414f3f5c2c4  boxpvp_notxt/boxpvp_notxt.zip
+e37d2af375a691899e16b6d49bb03dd7f6e3d8b9  wificraft_bigmiecz/wificraft_bigmiecz.zip
